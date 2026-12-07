@@ -18,7 +18,9 @@ import '../robots.txt';
 import '../sitemap.xml';
 
 // wireframe artifacts shown in the gallery (copied to dist as-is)
-import '../artifact--weddings--wireframe.html?wireframe';
 import '../artifact--honeymoons--wireframe.html?wireframe';
 import '../artifact--meetings--wireframe.html?wireframe';
 import '../artifact--maps--wireframe.html?wireframe';
+
+// before / after compare images
+import './images/honeymoons--final.jpg';

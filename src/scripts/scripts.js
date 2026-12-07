@@ -108,3 +108,40 @@
 	nextBtn.addEventListener('click', function () { go(1); });
 	lightbox.addEventListener('click', function (e) { if (e.target === lightbox) close(); });
 })();
+
+// Before / after compare: drag the handle (a range input) or jump with the buttons
+(function () {
+	Array.prototype.slice.call(document.querySelectorAll('.cmp')).forEach(function (root) {
+		var frame = root.querySelector('.cmp-frame');
+		var stage = root.querySelector('.cmp-stage');
+		var range = root.querySelector('.cmp-range');
+		var labelBefore = root.querySelector('.cmp-label-before');
+		var labelAfter = root.querySelector('.cmp-label-after');
+		var buttons = Array.prototype.slice.call(root.querySelectorAll('.cmp-btn'));
+		var stageWidth = Number(frame.getAttribute('data-stage-width')) || 1280;
+
+		function setPos(value) {
+			var p = Math.max(0, Math.min(100, Number(value)));
+			frame.style.setProperty('--pos', p + '%');
+			range.value = p;
+			range.setAttribute('aria-valuetext', p + '% wireframe');
+			labelBefore.style.opacity = p > 12 ? 1 : 0;
+			labelAfter.style.opacity = p < 88 ? 1 : 0;
+			buttons.forEach(function (b) {
+				b.setAttribute('aria-pressed', String(Number(b.getAttribute('data-pos')) === p));
+			});
+		}
+
+		range.addEventListener('input', function () { setPos(range.value); });
+		buttons.forEach(function (b) {
+			b.addEventListener('click', function () { setPos(b.getAttribute('data-pos')); });
+		});
+
+		// scale the wireframe stage to the frame's width
+		function fit() { stage.style.setProperty('--scale', frame.clientWidth / stageWidth); }
+		if ('ResizeObserver' in window) new ResizeObserver(fit).observe(frame);
+		else window.addEventListener('resize', fit);
+		fit();
+		setPos(range.value);
+	});
+})();
