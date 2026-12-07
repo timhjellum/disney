@@ -2,6 +2,7 @@
 import './style.css';
 // scripts
 import "./scripts/scripts.js";
+import "./scripts/meetings-hero.js";
 import "./scripts/skills.js";
 
 // meta images
@@ -27,3 +28,7 @@ import './images/honeymoons--final.jpg';
 import './images/venue-map--launched.jpg';
 import './images/venue-map--wireframe-map.jpg';
 import './images/venue-map--wireframe-thumb.jpg';
+
+// Meetings & Events hero (referenced from index.html, so imported here to ship them)
+import './images/disney-meetings__bg--back.png';
+import './images/monorail.png';

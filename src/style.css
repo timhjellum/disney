@@ -877,3 +877,173 @@ footer {
         max-width: 94vw;
     }
 }
+
+/* ===================================================================
+   MEETINGS & EVENTS HERO (ported from Atomic Labs: src/styles/disney.less)
+   Stage keeps the artwork's 2121 x 1414 shape so every layer lines up.
+   The monorail crosses on a timer (src/scripts/meetings-hero.js).
+   =================================================================== */
+@font-face {
+    font-family: "Montserrat";
+    src: url("fonts/montserrat-var.woff2") format("woff2");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* fan-made Disney-style face; free for personal / non-commercial use */
+@font-face {
+    font-family: "Waltograph";
+    src: url("fonts/waltographUI.ttf") format("truetype");
+    font-style: normal;
+    font-display: swap;
+}
+
+.me-hero {
+    position: relative;
+    background: #0a0a10;
+    color: #e8e8e8;
+    font-family: "Inter", system-ui, sans-serif;
+}
+
+.me-hero .stage {
+    position: relative;
+    width: 100%;
+    max-width: 1280px;
+    margin-inline: auto;
+    aspect-ratio: 2121 / 1414;
+    overflow: clip;
+    background-image: url("images/disney-meetings__bg--top.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: top center;
+}
+
+.me-hero .layer {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.me-hero .layer-svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+/* sun: bounces in once on load */
+.me-hero .sun-layer {
+    transform: translateY(130%);
+    opacity: 0;
+}
+
+.me-hero .sun-layer.in-view {
+    animation: meBounceIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* ground: static, "fixed to the bottom" */
+.me-hero .ground-layer {
+    z-index: 2;
+    background-image: url("images/disney-meetings__bg--bottom.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.me-hero .track-layer {
+    z-index: 3;
+}
+
+.me-hero .placeholder-box {
+    fill: rgba(255, 255, 255, 0.15);
+    stroke: none;
+}
+
+/* monorail: parked off the left edge; JS sends it across every 20s */
+.me-hero .train-layer {
+    z-index: 4;
+    transform: translateX(-140%);
+    transition: transform 9s cubic-bezier(0.45, 0.05, 0.55, 0.95);
+    will-change: transform;
+}
+
+/* ---------- header: plain text, top right (no card, not clickable) ---------- */
+.me-hero .header-layer {
+    z-index: 5;
+    opacity: 0;
+    transform: translateY(-16px);
+    pointer-events: none;
+}
+
+.me-hero .header-layer.in-view {
+    animation: meFadeSlideDown 0.7s ease-out 0.15s forwards;
+}
+
+.me-hero .header-layer > div {
+    position: absolute;
+    top: clamp(10px, 3vw, 44px);
+    right: clamp(12px, 3vw, 48px);
+    width: min(58%, 34rem);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    text-shadow: 0 2px 14px rgba(0, 0, 0, 0.55);
+}
+
+.me-hero h1 {
+    margin: 0;
+    padding: 0;
+    font-family: "Waltograph", sans-serif;
+    font-style: normal;
+    font-weight: normal;
+    text-transform: lowercase;
+    line-height: 1.2;
+    font-size: clamp(1.3rem, 5.5vw, 3.6rem);
+    color: #fff;
+}
+
+.me-hero h1:first-letter {
+    text-transform: uppercase;
+    font-size: 130%;
+}
+
+.me-hero h2 {
+    margin: 0.3em 0 0;
+    padding: 0;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 300;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    line-height: 1.35;
+    font-size: clamp(0.62rem, 1.9vw, 1.45rem);
+    color: #fff;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .me-hero .sun-layer.in-view,
+    .me-hero .header-layer.in-view {
+        animation: none;
+        transform: none;
+        opacity: 1;
+    }
+
+    .me-hero .train-layer {
+        transition: none;
+    }
+}
+
+@keyframes meBounceIn {
+    0% { transform: translateY(130%); opacity: 0; }
+    55% { transform: translateY(-6%); opacity: 1; }
+    75% { transform: translateY(3%); }
+    90% { transform: translateY(-1%); }
+    100% { transform: translateY(0%); opacity: 1; }
+}
+
+@keyframes meFadeSlideDown {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+

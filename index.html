@@ -70,18 +70,45 @@ gtag('config', 'G-0PNFFVC9SB');
 <body>
     <div class="page">
 
-        <div class="topbar">
-            <div class="kicker">Portfolio Case Study</div>
-            <!-- div class="meta">Information Architecture</div -->
-        </div>
+        <section class="me-hero" aria-label="Disney Meetings and Events">
+            <div class="stage">
 
-        <div class="hero">
-            <div class="hero-inner">
-                <div class="kicker">Disney Weddings, Honeymoons &amp; Meetings, Videos, and Interactive Venue Maps &middot; The Walt Disney Company</div>
-                <h1 class="display">Every love story.<br>One <em>magical</em> site.</h1>
-                <p>Disney's Weddings, Honeymoons, and Meetings, Videos, and Interactive Venue Maps public sites brought together products and services with no shared structure. As Lead Information Architect and UX Designer, I owned the architecture and experience end to end — turning a sprawling catalog into a site organized around how couples actually plan.</p>
+                <!-- SUN -->
+                <div class="layer sun-layer" id="me-sun">
+                    <svg class="layer-svg" viewBox="0 0 2121 1414" preserveAspectRatio="xMidYMid slice" role="presentation" aria-hidden="true">
+                        <filter id="disney-meetings__bg--back" height="100%" width="100%">
+                            <feImage href="/images/disney-meetings__bg--back.png"></feImage>
+                        </filter>
+                        <circle filter="url(#disney-meetings__bg--back)" cx="500" cy="800" r="480" stroke="black" stroke-width="3" fill="transparent" />
+                    </svg>
+                </div>
+
+                <!-- GROUND (static, "fixed to the bottom"; artwork is a CSS background) -->
+                <div class="layer ground-layer"></div>
+
+                <!-- TRACK -->
+                <div class="layer track-layer">
+                    <svg class="layer-svg" viewBox="0 0 2121 1414" preserveAspectRatio="xMidYMid slice" role="presentation" aria-hidden="true">
+                        <rect class="placeholder-box" x="0" y="660" width="2121" height="78" />
+                    </svg>
+                </div>
+
+                <!-- MONORAIL (crosses on a timer: src/scripts/meetings-hero.js) -->
+                <div class="layer train-layer" id="me-train">
+                    <svg class="layer-svg" viewBox="0 0 2121 1414" preserveAspectRatio="xMidYMid slice" role="presentation" aria-hidden="true">
+                        <image href="/images/monorail.png" y="560" style="width: 94%; aspect-ratio: 2839 / 205;" />
+                    </svg>
+                </div>
+
+                <div class="layer header-layer">
+                    <div>
+                        <h1>Disney's</h1>
+                        <h2>Weddings &amp; Honeymoons, Meetings and Events, Videos, and Interactive Venue Maps</h2>
+                    </div>
+                </div>
             </div>
-        </div>
+        </section>
+
         <div class="rule"></div>
 
         <div class="challenge">
