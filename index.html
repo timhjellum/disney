@@ -148,7 +148,7 @@ gtag('config', 'G-0PNFFVC9SB');
 
         <section class="cmp-section" aria-labelledby="cmpSectionTitle">
             <span class="kicker">Before / After</span>
-            <h2 class="display" id="cmpSectionTitle">From wireframe to final design</h2>
+            <h2 class="display" id="cmpSectionTitle">From wireframe to finished page</h2>
             <p class="gal-sub">Drag the handle, or jump straight to either side.</p>
             <div class="cmp-list">
             <article class="cmp" aria-labelledby="cmp-honeymoons-title">
@@ -249,6 +249,214 @@ gtag('config', 'G-0PNFFVC9SB');
                     <span class="cmp-label cmp-label-before">Before<span class="cmp-long"> &middot; Wireframe</span></span>
                     <span class="cmp-label cmp-label-after">After<span class="cmp-long"> &middot; Final design</span></span>
                     <input class="cmp-range" type="range" min="0" max="100" step="1" value="50" aria-label="Disney Honeymoons: compare wireframe and final design" aria-valuetext="50% wireframe">
+                    <div class="cmp-handle" aria-hidden="true">
+                        <span class="cmp-knob"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span>
+                    </div>
+                </div>
+            </article>
+
+            <article class="cmp" aria-labelledby="cmp-venue-map-title">
+                <div class="cmp-head">
+                    <div class="cmp-intro">
+                        <h3 class="cmp-title" id="cmp-venue-map-title">Interactive Venue Map</h3>
+                        <p class="cmp-desc">Theme Park and Venue Map: the information architecture wireframe beside the launched page.</p>
+                    </div>
+                    <div class="cmp-jump" role="group" aria-label="Interactive Venue Map: jump to">
+                        <button class="cmp-btn" type="button" data-pos="100" aria-pressed="false">Wireframe</button>
+                        <button class="cmp-btn" type="button" data-pos="50" aria-pressed="true">Split</button>
+                        <button class="cmp-btn" type="button" data-pos="0" aria-pressed="false">Launched</button>
+                    </div>
+                </div>
+                <div class="cmp-frame" style="--pos: 50%; aspect-ratio: 1512 / 1038" data-stage-width="1280">
+                    <img class="cmp-after" src="images/venue-map--launched.jpg" alt="Launched Theme Park and Venue Map page" width="1512" height="1038" loading="lazy">
+                    <div class="cmp-before" aria-hidden="true">
+                        <div class="cmp-stage" style="width: 1280px; height: 879px">
+<div style="position: absolute; inset: 0; display: flex; flex-direction: column; background: #fff; color: #1f2430; overflow: hidden">
+
+					<div style="display: flex; align-items: center; justify-content: space-between; padding: 18px 24px; border-bottom: 1px solid #e8eaee">
+						<span style="font-size: 20px; font-weight: 700">Interactive Venue Map</span>
+						<div style="width: 112px; height: 36px; border: 1.5px dashed #b9bec8; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #6b7180">Logo</div>
+					</div>
+
+					<div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 16px; padding: 16px 24px; background: #fafbfc; border-bottom: 1px solid #e8eaee">
+						<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 600; color: #4b5161"># of attendees<select style="width: 150px; height: 40px; border: 1px solid #cfd4dc; border-radius: 8px; padding: 0 12px; font: inherit; font-weight: 400; color: #1f2430; background: #fff">
+								<option>Any</option>
+							</select></label>
+						<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 600; color: #4b5161">Theme<select style="width: 150px; height: 40px; border: 1px solid #cfd4dc; border-radius: 8px; padding: 0 12px; font: inherit; font-weight: 400; color: #1f2430; background: #fff">
+								<option>Any</option>
+							</select></label>
+						<label style="display: flex; flex-direction: column; gap: 6px; font-size: 12px; font-weight: 600; color: #4b5161">Day or night<select style="width: 150px; height: 40px; border: 1px solid #cfd4dc; border-radius: 8px; padding: 0 12px; font: inherit; font-weight: 400; color: #1f2430; background: #fff">
+								<option>Any</option>
+							</select></label>
+						<button type="button" style="height: 40px; padding: 0 20px; border: 0; border-radius: 8px; background: #2f5bd3; color: #fff; font: inherit; font-weight: 600; font-size: 14px">Go</button>
+						<div style="width: 1px; height: 40px; background: #e2e5ea; margin: 0 8px"></div>
+						<div style="display: flex; flex-direction: column; gap: 6px">
+							<span style="font-size: 12px; font-weight: 600; color: #4b5161">Show me</span>
+							<div style="display: flex; gap: 8px">
+								<button type="button" aria-pressed="false" style="height: 40px; padding: 0 14px; border: 1px solid #cfd4dc; border-radius: 999px; background: #fff; color: #4b5161; font: inherit; font-size: 13px">Resorts</button>
+								<button type="button" aria-pressed="true" style="height: 40px; padding: 0 14px; border: 1px solid #2f5bd3; border-radius: 999px; background: #e9effc; color: #1e3f9e; font: inherit; font-size: 13px; font-weight: 600">✓ Event venues</button>
+								<button type="button" aria-pressed="false" style="height: 40px; padding: 0 14px; border: 1px solid #cfd4dc; border-radius: 999px; background: #fff; color: #4b5161; font: inherit; font-size: 13px">Activities</button>
+							</div>
+						</div>
+					</div>
+
+					<div style="flex: 1; min-height: 0; display: flex; gap: 20px; padding: 20px 24px">
+
+						<div style="width: 300px; flex-shrink: 0; display: flex; flex-direction: column; gap: 10px">
+							<div style="display: flex; align-items: center; gap: 8px">
+								<span style="width: 22px; height: 22px; border-radius: 50%; background: #1f2430; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">1</span>
+								<h2 style="margin: 0; font-size: 20px; color: #1f2430">Epcot®</h2>
+								<span style="margin-left: auto; font-size: 12px; color: #6b7180">10 venues</span>
+							</div>
+							<div style="display: flex; align-items: center; gap: 8px; font-size: 12px; color: #6b7180"><span style="width: 22px; height: 22px; border-radius: 50%; background: #1f2430; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">2</span>Venues in this park</div>
+							<ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 4px">
+
+								<li><button type="button" style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid #e8eaee; border-radius: 8px; background: #fff; font: inherit; font-size: 13px; text-align: left; color: #1f2430; min-height: 44px">
+										<span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 6px; background: #c2410c; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">1</span>
+										<span style="flex: 1; line-height: 1.3">American Adventure Parlor</span>
+										<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8a90a0" stroke-width="2" aria-hidden="true">
+											<path d="M12 5v14M5 12h14" />
+										</svg>
+									</button></li>
+
+								<li><button type="button" style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid #e8eaee; border-radius: 8px; background: #fff; font: inherit; font-size: 13px; text-align: left; color: #1f2430; min-height: 44px">
+										<span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 6px; background: #c2410c; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">2</span>
+										<span style="flex: 1; line-height: 1.3">American Adventure Rotunda</span>
+										<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8a90a0" stroke-width="2" aria-hidden="true">
+											<path d="M12 5v14M5 12h14" />
+										</svg>
+									</button></li>
+
+								<li><button type="button" style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid #e8eaee; border-radius: 8px; background: #fff; font: inherit; font-size: 13px; text-align: left; color: #1f2430; min-height: 44px">
+										<span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 6px; background: #c2410c; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">3</span>
+										<span style="flex: 1; line-height: 1.3">Living Seas Salon</span>
+										<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8a90a0" stroke-width="2" aria-hidden="true">
+											<path d="M12 5v14M5 12h14" />
+										</svg>
+									</button></li>
+
+								<li><button type="button" style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid #e8eaee; border-radius: 8px; background: #fff; font: inherit; font-size: 13px; text-align: left; color: #1f2430; min-height: 44px">
+										<span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 6px; background: #c2410c; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">4</span>
+										<span style="flex: 1; line-height: 1.3">Wonders Retreat</span>
+										<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8a90a0" stroke-width="2" aria-hidden="true">
+											<path d="M12 5v14M5 12h14" />
+										</svg>
+									</button></li>
+
+								<li><button type="button" style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid #e8eaee; border-radius: 8px; background: #fff; font: inherit; font-size: 13px; text-align: left; color: #1f2430; min-height: 44px">
+										<span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 6px; background: #c2410c; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">5</span>
+										<span style="flex: 1; line-height: 1.3">Dessert Parties</span>
+										<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8a90a0" stroke-width="2" aria-hidden="true">
+											<path d="M12 5v14M5 12h14" />
+										</svg>
+									</button></li>
+
+								<li><button type="button" style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid #e8eaee; border-radius: 8px; background: #fff; font: inherit; font-size: 13px; text-align: left; color: #1f2430; min-height: 44px">
+										<span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 6px; background: #c2410c; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">6</span>
+										<span style="flex: 1; line-height: 1.3">Odyssey</span>
+										<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8a90a0" stroke-width="2" aria-hidden="true">
+											<path d="M12 5v14M5 12h14" />
+										</svg>
+									</button></li>
+
+								<li><button type="button" style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid #e8eaee; border-radius: 8px; background: #fff; font: inherit; font-size: 13px; text-align: left; color: #1f2430; min-height: 44px">
+										<span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 6px; background: #c2410c; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">7</span>
+										<span style="flex: 1; line-height: 1.3">Dessert Parties</span>
+										<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8a90a0" stroke-width="2" aria-hidden="true">
+											<path d="M12 5v14M5 12h14" />
+										</svg>
+									</button></li>
+
+								<li><button type="button" style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid #e8eaee; border-radius: 8px; background: #fff; font: inherit; font-size: 13px; text-align: left; color: #1f2430; min-height: 44px">
+										<span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 6px; background: #c2410c; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">8</span>
+										<span style="flex: 1; line-height: 1.3">Great Hall of China</span>
+										<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8a90a0" stroke-width="2" aria-hidden="true">
+											<path d="M12 5v14M5 12h14" />
+										</svg>
+									</button></li>
+
+								<li><button type="button" style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid #e8eaee; border-radius: 8px; background: #fff; font: inherit; font-size: 13px; text-align: left; color: #1f2430; min-height: 44px">
+										<span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 6px; background: #c2410c; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">9</span>
+										<span style="flex: 1; line-height: 1.3">Wonders of Life Pavilion</span>
+										<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8a90a0" stroke-width="2" aria-hidden="true">
+											<path d="M12 5v14M5 12h14" />
+										</svg>
+									</button></li>
+
+								<li><button type="button" style="width: 100%; display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid #e8eaee; border-radius: 8px; background: #fff; font: inherit; font-size: 13px; text-align: left; color: #1f2430; min-height: 44px">
+										<span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 6px; background: #c2410c; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">10</span>
+										<span style="flex: 1; line-height: 1.3">World ShowPlace Pavilion</span>
+										<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#8a90a0" stroke-width="2" aria-hidden="true">
+											<path d="M12 5v14M5 12h14" />
+										</svg>
+									</button></li>
+
+							</ul>
+						</div>
+
+						<div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+							<div style="position: relative; flex: 1; min-height: 0; border: 1px solid #d7dbe2; border-radius: 12px; background: #94c46a; overflow: hidden">
+								<div style="position: absolute; top: 0; height: 100%; left: 50%; transform: translateX(-50%); aspect-ratio: 1000 / 1062">
+									<img src="images/venue-map--wireframe-map.jpg" alt="Illustrated Epcot map" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover">
+
+									<span style="position: absolute; left: 43%; top: 8%; width: 28px; height: 28px; margin: -14px 0 0 -14px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #c2410c; box-shadow: 0 2px 6px rgba(0,0,0,.25); display: flex; align-items: center; justify-content: center"><span style="transform: rotate(45deg); color: #fff; font-size: 11px; font-weight: 700">1</span></span>
+
+									<span style="position: absolute; left: 50%; top: 10%; width: 28px; height: 28px; margin: -14px 0 0 -14px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #c2410c; box-shadow: 0 2px 6px rgba(0,0,0,.25); display: flex; align-items: center; justify-content: center"><span style="transform: rotate(45deg); color: #fff; font-size: 11px; font-weight: 700">2</span></span>
+
+									<span style="position: absolute; left: 61%; top: 87%; width: 28px; height: 28px; margin: -14px 0 0 -14px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #c2410c; box-shadow: 0 2px 6px rgba(0,0,0,.25); display: flex; align-items: center; justify-content: center"><span style="transform: rotate(45deg); color: #fff; font-size: 11px; font-weight: 700">3</span></span>
+
+									<span style="position: absolute; left: 13%; top: 86%; width: 28px; height: 28px; margin: -14px 0 0 -14px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #c2410c; box-shadow: 0 2px 6px rgba(0,0,0,.25); display: flex; align-items: center; justify-content: center"><span style="transform: rotate(45deg); color: #fff; font-size: 11px; font-weight: 700">4</span></span>
+
+									<span style="position: absolute; left: 44%; top: 51%; width: 28px; height: 28px; margin: -14px 0 0 -14px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #c2410c; box-shadow: 0 2px 6px rgba(0,0,0,.25); display: flex; align-items: center; justify-content: center"><span style="transform: rotate(45deg); color: #fff; font-size: 11px; font-weight: 700">5</span></span>
+
+									<span style="position: absolute; left: 33%; top: 56%; width: 28px; height: 28px; margin: -14px 0 0 -14px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #c2410c; box-shadow: 0 2px 6px rgba(0,0,0,.25); display: flex; align-items: center; justify-content: center"><span style="transform: rotate(45deg); color: #fff; font-size: 11px; font-weight: 700">6</span></span>
+
+									<span style="position: absolute; left: 59%; top: 51%; width: 28px; height: 28px; margin: -14px 0 0 -14px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #c2410c; box-shadow: 0 2px 6px rgba(0,0,0,.25); display: flex; align-items: center; justify-content: center"><span style="transform: rotate(45deg); color: #fff; font-size: 11px; font-weight: 700">7</span></span>
+
+									<span style="position: absolute; left: 18%; top: 31%; width: 28px; height: 28px; margin: -14px 0 0 -14px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #c2410c; box-shadow: 0 2px 6px rgba(0,0,0,.25); display: flex; align-items: center; justify-content: center"><span style="transform: rotate(45deg); color: #fff; font-size: 11px; font-weight: 700">8</span></span>
+
+									<span style="position: absolute; left: 21%; top: 81%; width: 28px; height: 28px; margin: -14px 0 0 -14px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #c2410c; box-shadow: 0 2px 6px rgba(0,0,0,.25); display: flex; align-items: center; justify-content: center"><span style="transform: rotate(45deg); color: #fff; font-size: 11px; font-weight: 700">9</span></span>
+
+									<span style="position: absolute; left: 75%; top: 47%; width: 28px; height: 28px; margin: -14px 0 0 -14px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); background: #c2410c; box-shadow: 0 2px 6px rgba(0,0,0,.25); display: flex; align-items: center; justify-content: center"><span style="transform: rotate(45deg); color: #fff; font-size: 11px; font-weight: 700">10</span></span>
+
+								</div>
+								<div style="position: absolute; left: 16px; top: 16px; bottom: 16px; width: 44px; display: flex; flex-direction: column; align-items: center; gap: 8px; background: #fff; border: 1px solid #d7dbe2; border-radius: 10px; padding: 6px 0">
+									<button type="button" aria-label="Zoom in" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: #f3f4f6; font-size: 18px; font-weight: 600; color: #1f2430">+</button>
+									<div style="flex: 1; position: relative; width: 4px; border-radius: 2px; background: #e2e5ea"><span style="position: absolute; left: -8px; top: 45%; width: 20px; height: 20px; border-radius: 50%; background: #2f5bd3; border: 3px solid #fff; box-shadow: 0 1px 4px rgba(0,0,0,.25)"></span></div>
+									<button type="button" aria-label="Zoom out" style="width: 36px; height: 36px; border: 0; border-radius: 8px; background: #f3f4f6; font-size: 18px; font-weight: 600; color: #1f2430">−</button>
+								</div>
+								<span style="position: absolute; left: 66px; top: 44%; width: 22px; height: 22px; border-radius: 50%; background: #1f2430; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">3</span>
+								<span style="position: absolute; left: 66px; bottom: 22px; width: 22px; height: 22px; border-radius: 50%; background: #1f2430; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">6</span>
+								<a href="#" style="position: absolute; right: 16px; top: 16px; display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px; background: #fff; border: 1px solid #d7dbe2; border-radius: 8px; font-size: 13px; font-weight: 600; text-decoration: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+										<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
+									</svg>Full map</a>
+								<span style="position: absolute; right: 144px; top: 25px; width: 22px; height: 22px; border-radius: 50%; background: #1f2430; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">5</span>
+								<div style="position: absolute; right: 16px; bottom: 16px; width: 150px; height: 110px; background: #fff; border: 1px solid #d7dbe2; border-radius: 8px; padding: 6px; box-sizing: border-box">
+									<div style="position: relative; width: 100%; height: 100%; border-radius: 4px; overflow: hidden; background: #e6e9ee"><img src="images/venue-map--wireframe-thumb.jpg" alt="" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover"><span style="position: absolute; left: 38%; top: 30%; width: 34px; height: 26px; border: 2px solid #2f5bd3; background: rgba(47,91,211,.15); border-radius: 3px"></span></div>
+								</div>
+								<span style="position: absolute; right: 176px; bottom: 60px; width: 22px; height: 22px; border-radius: 50%; background: #1f2430; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">4</span>
+							</div>
+
+							<div style="display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; padding: 14px 16px; border: 1px solid #e2e5ea; border-radius: 12px; background: #fafbfc">
+								<span style="width: 100%; font-size: 13px; font-weight: 600">Getting around</span>
+								<label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #4b5161">From<select style="width: 200px; height: 40px; border: 1px solid #cfd4dc; border-radius: 8px; padding: 0 12px; font: inherit; color: #1f2430; background: #fff">
+										<option>Select a location</option>
+									</select></label>
+								<label style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #4b5161">To<select style="width: 200px; height: 40px; border: 1px solid #cfd4dc; border-radius: 8px; padding: 0 12px; font: inherit; color: #1f2430; background: #fff">
+										<option>Select a location</option>
+									</select></label>
+								<div style="display: flex; flex-direction: column; gap: 4px; font-size: 12px; color: #4b5161">Distance<span style="height: 40px; min-width: 110px; box-sizing: border-box; border: 1px dashed #cfd4dc; border-radius: 8px; display: flex; align-items: center; padding: 0 12px; color: #6b7180; font-size: 14px">— miles</span></div>
+								<a href="#" style="margin-left: auto; font-size: 13px; font-weight: 600; line-height: 40px">Printable transportation methods</a>
+							</div>
+						</div>
+
+					</div>
+				</div>
+                        </div>
+                    </div>
+                    <span class="cmp-label cmp-label-before">Before<span class="cmp-long"> &middot; Wireframe</span></span>
+                    <span class="cmp-label cmp-label-after">After<span class="cmp-long"> &middot; Launched</span></span>
+                    <input class="cmp-range" type="range" min="0" max="100" step="1" value="50" aria-label="Interactive Venue Map: compare wireframe and launched page" aria-valuetext="50% wireframe">
                     <div class="cmp-handle" aria-hidden="true">
                         <span class="cmp-knob"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></span>
                     </div>

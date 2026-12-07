@@ -24,3 +24,6 @@ import '../artifact--maps--wireframe.html?wireframe';
 
 // before / after compare images
 import './images/honeymoons--final.jpg';
+import './images/venue-map--launched.jpg';
+import './images/venue-map--wireframe-map.jpg';
+import './images/venue-map--wireframe-thumb.jpg';
