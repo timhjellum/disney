@@ -16,6 +16,8 @@
       "type": "image/png",
       "sizes": "512x512"
     }
-  ]
-} 
-
+  ],
+  "name": "Disney Weddings, Honeymoons & Meetings Case Study Portfolio",
+  "short_name": "Disney",
+  "description": "Rebuilt Disney's Weddings, Honeymoons and Meetings sites around one taxonomy, organized the way couples actually plan rather than how the business was structured."
+}

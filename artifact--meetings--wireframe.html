@@ -1,0 +1,230 @@
+
+<title>Virtual Site Inspector — Wireframe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif}
+a{color:#2f5bd3}a:hover{color:#1e3f9e}
+select{appearance:none}
+</style>
+<style>
+/* The wireframe is drawn at 1440px wide and scaled as one piece to fit the screen,
+   so it keeps its aspect ratio at every size (never scaled above 100%). */
+html{background:#f3f4f6}
+body{margin:0;overflow-x:hidden}
+.wf-fit{position:relative;width:100%;max-width:1440px;margin:0 auto;overflow:hidden}
+.wf-stage{position:absolute;left:0;top:0;width:1440px;transform-origin:0 0}
+a[href="#"]{cursor:default}
+</style>
+
+<div class="wf-fit">
+<div class="wf-stage">
+<div style="width: 1440px; min-height: 1180px; box-sizing: border-box; background: #f3f4f6; color: #1f2430; padding: 32px 40px 40px; display: flex; flex-direction: column; gap: 24px">
+
+<div style="display: flex; align-items: center; justify-content: space-between; gap: 24px; background: #fff; border: 1px solid #e2e5ea; border-radius: 12px; padding: 16px 24px">
+<div style="display: flex; flex-wrap: wrap; gap: 12px 36px; font-size: 13px">
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #6b7180; font-size: 11px; text-transform: uppercase; letter-spacing: .08em">Client</span><span style="font-weight: 600">Disney Meetings</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #6b7180; font-size: 11px; text-transform: uppercase; letter-spacing: .08em">Project</span><span style="font-weight: 600">Virtual Site Inspector</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #6b7180; font-size: 11px; text-transform: uppercase; letter-spacing: .08em">Document</span><span style="font-weight: 600">Information Architecture</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #6b7180; font-size: 11px; text-transform: uppercase; letter-spacing: .08em">Section</span><span style="font-weight: 600">Ballrooms &amp; Exhibition Spaces Detail Arrangement</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="color: #6b7180; font-size: 11px; text-transform: uppercase; letter-spacing: .08em">Version</span><span style="font-weight: 600">April 17, 2008</span></div>
+</div>
+<span style="font-size: 12px; color: #4b5161; background: #eef0f4; border-radius: 999px; padding: 6px 12px; white-space: nowrap">Wireframe · no visual design or branding</span>
+</div>
+
+<div style="display: flex; gap: 32px; align-items: flex-start">
+
+<div style="width: 320px; flex-shrink: 0; display: flex; flex-direction: column; gap: 20px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #6b7180">Story</span>
+<h1 style="margin: 0; font-size: 22px; line-height: 1.25">Preview a room arrangement</h1>
+<p style="margin: 0; font-size: 14px; line-height: 1.55; color: #4b5161">The meeting planner hovers over Banquet Rounds in the ballroom and exhibition space arrangements. The detail view shows how the space would hold a banquet rounds arrangement.</p>
+</div>
+<ol style="list-style: none; margin: 0; padding: 0">
+<li style="display: flex; gap: 12px; background: #fff; border: 1px solid #e2e5ea; border-radius: 10px; padding: 12px 14px">
+<span style="flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: #2f5bd3; color: #fff; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">1</span>
+<div style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 14px; font-weight: 600">Hover an arrangement</span><span style="font-size: 13px; line-height: 1.45; color: #4b5161">Hovering Banquet Rounds highlights the row and draws that layout in the room detail.</span></div>
+</li>
+</ol>
+</div>
+
+<div style="flex: 1; min-width: 0; background: #fff; border: 1px solid #d7dbe2; border-radius: 16px; box-shadow: 0 8px 24px rgba(20,25,40,.06); overflow: hidden">
+
+<div style="display: flex; align-items: center; justify-content: space-between; padding: 18px 24px 0">
+<span style="font-size: 20px; font-weight: 700">Virtual Site Inspector</span>
+<div style="width: 112px; height: 36px; border: 1.5px dashed #b9bec8; border-radius: 6px; display: flex; align-items: center; justify-content: center; font-size: 12px; color: #6b7180">Logo</div>
+</div>
+<div role="tablist" aria-label="Site inspector views" style="display: flex; gap: 4px; padding: 14px 24px 0; border-bottom: 1px solid #e8eaee">
+<button type="button" role="tab" aria-selected="true" style="height: 44px; padding: 0 16px; border: 0; border-bottom: 3px solid #2f5bd3; background: none; font: inherit; font-size: 14px; font-weight: 600; color: #1f2430">Resorts &amp; floor plans</button>
+<button type="button" role="tab" aria-selected="false" style="height: 44px; padding: 0 16px; border: 0; border-bottom: 3px solid transparent; background: none; font: inherit; font-size: 14px; color: #4b5161">Photos</button>
+<button type="button" role="tab" aria-selected="false" style="height: 44px; padding: 0 16px; border: 0; border-bottom: 3px solid transparent; background: none; font: inherit; font-size: 14px; color: #4b5161">360 tour</button>
+<button type="button" role="tab" aria-selected="false" style="height: 44px; padding: 0 16px; border: 0; border-bottom: 3px solid transparent; background: none; font: inherit; font-size: 14px; color: #4b5161">Compare</button>
+</div>
+
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 24px 0">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<h2 style="margin: 0; font-size: 22px">Disney's Yacht &amp; Beach Club Resorts</h2>
+<div style="display: flex; align-items: center; gap: 6px; font-size: 12px; color: #6b7180"><a href="#">Resorts</a><span aria-hidden="true">›</span><a href="#">Disney's Yacht &amp; Beach Club</a><span aria-hidden="true">›</span><span>Ballroom #6</span></div>
+</div>
+<div style="display: flex; gap: 8px">
+<label style="display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 600; color: #4b5161">Space<select style="width: 160px; height: 40px; border: 1px solid #cfd4dc; border-radius: 8px; padding: 0 12px; font: inherit; font-weight: 400; color: #1f2430; background: #fff"><option>Ballroom #6</option></select></label>
+<a href="#" style="display: flex; align-items: center; gap: 8px; height: 40px; padding: 0 14px; border: 1px solid #cfd4dc; border-radius: 8px; font-size: 13px; font-weight: 600; text-decoration: none"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Resort view</a>
+</div>
+</div>
+
+<div style="display: flex; gap: 20px; padding: 20px 24px">
+
+<div style="width: 300px; flex-shrink: 0; display: flex; flex-direction: column; gap: 14px">
+<div style="display: flex; align-items: center; gap: 8px; font-size: 14px"><span style="color: #4b5161">Attendees</span><strong>501–1000</strong><a href="#" style="font-size: 12px">Change</a></div>
+<div style="border: 1px solid #e2e5ea; border-radius: 10px; overflow: hidden">
+<div style="padding: 10px 14px; background: #fafbfc; border-bottom: 1px solid #e8eaee; font-size: 13px; font-weight: 700">Ballrooms &amp; exhibition spaces</div>
+<div style="display: flex; justify-content: space-between; padding: 8px 14px; font-size: 11px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: #6b7180"><span>Arrangement</span><span>Capacity</span></div>
+<ul style="list-style: none; margin: 0; padding: 0 6px 6px; display: flex; flex-direction: column; gap: 2px">
+
+<li>
+<a href="#" style="display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 8px; border-radius: 8px; text-decoration: none; font-size: 14px; background: transparent; color: #6b7180; font-weight: 500; pointer-events: none"><span style="flex: 1">Theatre style</span><span>—</span></a>
+</li>
+
+<li>
+<a href="#" style="display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 8px; border-radius: 8px; text-decoration: none; font-size: 14px; background: transparent; color: #2f5bd3; font-weight: 500; pointer-events: auto"><span style="flex: 1">School room</span><span>700</span></a>
+</li>
+
+<li>
+<a href="#" style="display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 8px; border-radius: 8px; text-decoration: none; font-size: 14px; background: transparent; color: #2f5bd3; font-weight: 500; pointer-events: auto"><span style="flex: 1">Conference</span><span>501–1000</span></a>
+</li>
+
+<li>
+<a href="#" style="display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 8px; border-radius: 8px; text-decoration: none; font-size: 14px; background: transparent; color: #2f5bd3; font-weight: 500; pointer-events: auto"><span style="flex: 1">U-shape</span><span>501–1000</span></a>
+</li>
+
+<li>
+<a href="#" style="display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 8px; border-radius: 8px; text-decoration: none; font-size: 14px; background: #e9effc; color: #1e3f9e; font-weight: 700; pointer-events: auto"><span style="flex: 1">Banquet rounds</span><span style="width: 22px; height: 22px; border-radius: 50%; background: #1f2430; color: #fff; font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center">1</span><span>501–1000</span></a>
+</li>
+
+<li>
+<a href="#" style="display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 8px; border-radius: 8px; text-decoration: none; font-size: 14px; background: transparent; color: #2f5bd3; font-weight: 500; pointer-events: auto"><span style="flex: 1">Reception</span><span>700</span></a>
+</li>
+
+</ul>
+<div style="padding: 10px 14px 6px; border-top: 1px solid #e8eaee; font-size: 13px; font-weight: 700">Booth arrangements</div>
+<ul style="list-style: none; margin: 0; padding: 0 14px 12px; display: flex; flex-direction: column; gap: 10px; font-size: 14px; color: #6b7180">
+<li style="display: flex; justify-content: space-between"><span>8′ × 10′ booths</span><span>—</span></li>
+<li style="display: flex; justify-content: space-between"><span>10′ × 10′ booths</span><span>—</span></li>
+</ul>
+</div>
+</div>
+
+<div style="flex: 1; min-width: 0; display: flex; gap: 12px; align-items: flex-start">
+<div role="group" aria-label="Table size" style="display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 8px 6px; background: #fff; border: 1px solid #d7dbe2; border-radius: 999px">
+<button type="button" aria-label="Large tables" aria-pressed="true" style="width: 44px; height: 44px; border-radius: 50%; border: 0; background: #e9effc; display: flex; align-items: center; justify-content: center"><span style="width: 28px; height: 28px; border-radius: 50%; background: #2f5bd3"></span></button>
+<button type="button" aria-label="Medium tables" aria-pressed="false" style="width: 44px; height: 44px; border-radius: 50%; border: 0; background: transparent; display: flex; align-items: center; justify-content: center"><span style="width: 20px; height: 20px; border-radius: 50%; background: #c3c9d4"></span></button>
+<button type="button" aria-label="Small tables" aria-pressed="false" style="width: 44px; height: 44px; border-radius: 50%; border: 0; background: transparent; display: flex; align-items: center; justify-content: center"><span style="width: 14px; height: 14px; border-radius: 50%; background: #c3c9d4"></span></button>
+</div>
+
+<div style="flex: 1; min-width: 0; border: 1px solid #d7dbe2; border-radius: 12px; padding: 20px 24px; display: flex; flex-direction: column; gap: 16px">
+<h3 style="margin: 0; font-size: 18px">Ballroom #6: Banquet room arrangement</h3>
+<div style="position: relative; height: 300px; border-radius: 8px; background: #eef1f6; border: 2px solid #9aa3b2; overflow: hidden">
+
+<span style="position: absolute; left: 10%; top: 18%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; background: #fff; border: 3px solid #2f5bd3; box-sizing: border-box"></span>
+
+<span style="position: absolute; left: 10%; top: 50%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; background: #fff; border: 3px solid #2f5bd3; box-sizing: border-box"></span>
+
+<span style="position: absolute; left: 10%; top: 82%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; background: #fff; border: 3px solid #2f5bd3; box-sizing: border-box"></span>
+
+<span style="position: absolute; left: 26%; top: 34%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; background: #fff; border: 3px solid #2f5bd3; box-sizing: border-box"></span>
+
+<span style="position: absolute; left: 26%; top: 66%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; background: #fff; border: 3px solid #2f5bd3; box-sizing: border-box"></span>
+
+<span style="position: absolute; left: 42%; top: 18%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; background: #fff; border: 3px solid #2f5bd3; box-sizing: border-box"></span>
+
+<span style="position: absolute; left: 42%; top: 50%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; background: #fff; border: 3px solid #2f5bd3; box-sizing: border-box"></span>
+
+<span style="position: absolute; left: 42%; top: 82%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; background: #fff; border: 3px solid #2f5bd3; box-sizing: border-box"></span>
+
+<span style="position: absolute; left: 58%; top: 34%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; background: #fff; border: 3px solid #2f5bd3; box-sizing: border-box"></span>
+
+<span style="position: absolute; left: 58%; top: 66%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; background: #fff; border: 3px solid #2f5bd3; box-sizing: border-box"></span>
+
+<span style="position: absolute; left: 74%; top: 18%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; background: #fff; border: 3px solid #2f5bd3; box-sizing: border-box"></span>
+
+<span style="position: absolute; left: 74%; top: 50%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; background: #fff; border: 3px solid #2f5bd3; box-sizing: border-box"></span>
+
+<span style="position: absolute; left: 74%; top: 82%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; background: #fff; border: 3px solid #2f5bd3; box-sizing: border-box"></span>
+
+<span style="position: absolute; left: 90%; top: 34%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; background: #fff; border: 3px solid #2f5bd3; box-sizing: border-box"></span>
+
+<span style="position: absolute; left: 90%; top: 66%; width: 58px; height: 58px; margin: -29px 0 0 -29px; border-radius: 50%; background: #fff; border: 3px solid #2f5bd3; box-sizing: border-box"></span>
+
+</div>
+<p style="margin: -6px 0 0; font-size: 12px; color: #6b7180">15 rounds · 501–1000 guests</p>
+<ul style="margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 24px; font-size: 14px">
+<li style="display: flex; gap: 8px"><span style="color: #6b7180">Area</span><strong>17,000 sq ft</strong></li>
+<li style="display: flex; gap: 8px"><span style="color: #6b7180">Ceilings</span><strong>24 ft</strong></li>
+<li style="display: flex; gap: 8px"><span style="color: #6b7180">Business center</span><strong>Dedicated</strong></li>
+<li style="display: flex; gap: 8px"><span style="color: #6b7180">Breakout rooms</span><strong>4</strong></li>
+</ul>
+<p style="margin: 0; padding: 10px 12px; border-radius: 8px; background: #f6f7f9; font-size: 12px; line-height: 1.5; color: #4b5161">This is a visual representation of how this space could look. Final arrangements may differ.</p>
+</div>
+</div>
+</div>
+
+<div style="display: flex; gap: 24px; align-items: stretch; margin: 0 24px 24px; padding: 16px; border: 1px solid #e2e5ea; border-radius: 12px; background: #fafbfc">
+<div style="width: 300px; flex-shrink: 0; display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 13px; font-weight: 600">Floor plan</span>
+<div style="position: relative; height: 130px; border: 1.5px solid #9aa3b2; border-radius: 6px; background: #fff">
+<span style="position: absolute; left: 22%; top: 18%; width: 56%; height: 64%; border: 1.5px solid #9aa3b2"></span>
+<span style="position: absolute; left: 24%; top: 22%; width: 10%; height: 56%; background: rgba(47,91,211,.22); border: 1.5px solid #2f5bd3"></span>
+<span style="position: absolute; left: 66%; top: 22%; width: 10%; height: 56%; background: rgba(47,91,211,.22); border: 1.5px solid #2f5bd3"></span>
+<span style="position: absolute; left: 4%; top: 46%; width: 14%; height: 40%; border: 1.5px solid #9aa3b2"></span>
+<span style="position: absolute; right: 4%; top: 30%; width: 12%; height: 50%; border: 1.5px solid #9aa3b2"></span>
+<span style="position: absolute; left: 30%; top: 4%; width: 40%; height: 10%; border: 1.5px solid #9aa3b2"></span>
+</div>
+</div>
+<div style="flex: 1; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; font-size: 14px">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 13px; font-weight: 600">Resorts that match your criteria</span>
+<a href="#">Disney's BoardWalk Inn</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 13px; font-weight: 600">All other resorts</span>
+<a href="#">Disney's Contemporary Resort</a>
+<a href="#">Disney's Coronado Springs Resort</a>
+<a href="#">Disney's Grand Floridian Resort &amp; Spa</a>
+<a href="#">Disney's Yacht &amp; Beach Club Resorts</a>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+</div>
+<script>
+// Scale the 1440px wireframe to the available width, keeping its aspect ratio
+(function () {
+  var fit = document.querySelector(".wf-fit");
+  var stage = document.querySelector(".wf-stage");
+  function resize() {
+    var scale = Math.min(1, fit.clientWidth / 1440);
+    stage.style.transform = "scale(" + scale + ")";
+    fit.style.height = stage.offsetHeight * scale + "px";
+  }
+  if ("ResizeObserver" in window) {
+    var ro = new ResizeObserver(resize);
+    ro.observe(fit);
+    ro.observe(stage);
+  } else {
+    window.addEventListener("resize", resize);
+    window.addEventListener("load", resize);
+  }
+  resize();
+})();
+
+// Demo-only links: keep "#" links from jumping to the top.
+document.addEventListener("click", function (e) {
+  var a = e.target.closest('a[href="#"]');
+  if (a) e.preventDefault();
+});
+</script>
+
