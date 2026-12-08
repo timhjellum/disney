@@ -4,16 +4,16 @@
 ![Disney](images/og-image.jpg)
 <br><br><br>
 <figure>
-<img src="/blob/main/src/images/apple-touch-icon.png" alt="" />
+<img src="/main/src/images/apple-touch-icon.png" alt="" />
   <figcaption>apple-touch-icon.png (180x180) icon for Android devices</figcaption>
 </figure>
 <br><br><br>
 <figure>
-<img src="/blob/main/src/images/icon-192.png" alt="" width="192" height="192" />
+<img src="/main/src/images/icon-192.png" alt="" width="192" height="192" />
   <figcaption>icon-192x192.png (512�512) icon for Android devices</figcaption>
 </figure>
 <br><br><br>
-<figure><img src="/blob/main/src/images/icon-512.png" alt="" width="512" height="512" />
+<figure><img src="/main/src/images/icon-512.png" alt="" width="512" height="512" />
     <figcaption>icon-512.png (512�512) icon for Android devices</figcaption>
 </figure>
 <br><br><br>
