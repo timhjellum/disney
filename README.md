@@ -25,11 +25,11 @@
 <br>
 <br>
 <figure>
-  <img src="/src/images/favicon.ico" alt="" width="32" height="32" />
+  <img src="favicon.ico" alt="" width="32" height="32" />
   <figcaption>favicon.ico</figcaption>
 </figure>
 <br><br><br>
-<figure><img src="/src/images/images/icon.svg" alt="" width="32" height="32" />
+<figure><img src="/src/images/icon.svg" alt="" width="32" height="32" />
   <figcaption>icon.svg (vector)</figcaption>
 </figure>
 <br><br><br>
