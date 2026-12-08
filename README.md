@@ -1,7 +1,7 @@
 # Disney #
 [![Netlify Status](https://api.netlify.com/api/v1/badges/92226321-012b-4815-a415-72381615950e/deploy-status)](https://disney.netlify.app/deploys)
 <br><br><br>
-![Disney](images/og-image.jpg)
+![Disney](/src/images/og-image.jpg)
 <br><br><br>
 <figure>
 <img src="/src/images/apple-touch-icon.png" alt="" />
@@ -18,18 +18,18 @@
 </figure>
 <br><br><br>
 <figure>
-<img src="/blob/main/src/images/icon-mask.png" alt="" width="512" height="512" />
+<img src="/src/images/icon-mask.png" alt="" width="512" height="512" />
   <figcaption>icon-mask.png (512x512) - mask is simulated</figcaption>
 </figure>
 <br>
 <br>
 <br>
 <figure>
-  <img src="/blob/main/src/images/favicon.ico" alt="" width="32" height="32" />
+  <img src="/src/images/favicon.ico" alt="" width="32" height="32" />
   <figcaption>favicon.ico</figcaption>
 </figure>
 <br><br><br>
-<figure><img src="/blob/main/src/images/icon.svg" alt="" width="32" height="32" />
+<figure><img src="/src/images/images/icon.svg" alt="" width="32" height="32" />
   <figcaption>icon.svg (vector)</figcaption>
 </figure>
 <br><br><br>
